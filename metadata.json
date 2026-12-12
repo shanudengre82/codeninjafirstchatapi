@@ -1,0 +1,6 @@
+{
+  "name": "QueryLoop — Research Tool-Loop API",
+  "description": "Multi-tool agentic research API and interactive developer workbench integrating DuckDuckGo, Wikipedia, ArXiv, and PubMed with flat chat history state.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
